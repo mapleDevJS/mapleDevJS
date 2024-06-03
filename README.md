@@ -1,21 +1,15 @@
-## Hello World! <img src="https://raw.githubusercontent.com/fcsmJS/fcsmJS/master/gifs/Hi.gif" width="30px"></h2>
+## Hello World! <img src="https://raw.githubusercontent.com/mapleDevJS/mapleDevJS/master/gifs/Hi.gif" width="30px"></h2>
 
 ![image](https://user-images.githubusercontent.com/25826551/123519313-61ca4e80-d678-11eb-8a7d-1e56425c936e.png)
 
-<a href="https://twitter.com/alessio_gio">
-  <img align="left" alt="Alexey`s Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />
-</a>
-<a href="https://www.linkedin.com/in/alexey-ivanov-fcsmJS/">
+<a href="[https://www.linkedin.com/in/alexey-ivanov-mapleDevJS/](https://www.linkedin.com/in/alexey-ivanov-mapledev/)">
   <img align="left" alt="Alexey`s Linkdein" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
 </a>
-<a href="https://github.com/fcsmJS">
+<a href="https://github.com/mapleDevJS">
   <img align="left" alt="Alexey`s Github" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" />
 </a>
-<a href="https://t.me/fcsm_js">
+<a href="https://t.me/maple_dev">
   <img align="left" alt="Alexey`s Telegram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/telegram.svg" />
-</a>
-<a href="https://www.facebook.com/alexey.ivanov.private/">
-  <img align="left" alt="Alexey`s Facebook" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/facebook.svg" />
 </a>
 
 ![](https://www.codewars.com/users/fcsmJS/badges/micro)
@@ -37,7 +31,7 @@ I'm a frontend developer based in Toronto, ON (GTA) (Canada). I'm a passionate l
 - **Version control:** Git.
 
 ### 📫 How to reach me:
-- alexey.ivanov.js@gmail.com | [LinkedIn](https://www.linkedin.com/in/alexey-ivanov-fcsmJS) | [Twitter](https://twitter.com/alessio_gio)
+- alexey.ivanov.js@gmail.com | [LinkedIn][https://www.linkedin.com/in/alexey-ivanov-mapleDevJS/](https://www.linkedin.com/in/alexey-ivanov-mapledev/)
 
 ⚡ Fun fact: Equal is Not Always Equal in Javascript 🤣. Hire [me](mailto:alexey.ivanov.js@gmail.com?Subject=Hello%20Alexey) 👨‍💻.
 
@@ -67,4 +61,4 @@ I am currently open for full-time job in Toronto, GTA (Canada).
 
 ![Github stats](https://github-readme-stats.vercel.app/api?username=fcsmJS&show_icons=true&hide_border=true)
 
-⭐️ From [fcsmJS](https://github.com/fcsmJS)
+⭐️ From [fcsmJS](https://github.com/mapleDevJS)
